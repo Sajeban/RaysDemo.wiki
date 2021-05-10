@@ -6,7 +6,13 @@ print-> Prints a statement and the cursor stays in the same line<br>
 >  print "Hello World"<br>
 Speak-> Generates audio as an output<br>
 > speak "Hello World"<br>
-
+<h1>Assigning Values</h1>
+<pre>
+num = 5
+value = 5.2
+name = "Sajeban"
+status = false
+</pre>
 <h1>Repetition Statements</h1>
 <h2>Repeat Statement</h2>
 <pre>
@@ -78,4 +84,15 @@ return "Hello World"
 endmethod
 
 call identifier
+</pre>
+
+
+<h1>Getting Input</h1>
+<h2>Shorthand Way</h2>
+<pre>
+name = input
+</pre>
+<h2>Calling like a method</h2>
+<pre>
+name = call input
 </pre>
