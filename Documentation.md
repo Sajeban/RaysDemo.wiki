@@ -24,14 +24,14 @@ x=x-1
 endwhile
 </pre>
 
-<h1>Conditional Statements<h1>
-<h2>If Condition<h2>
+<h1>Conditional Statements</h1>
+<h2>If Condition</h2>
 <pre>
 if condition
 //statements
 endif
 </pre>
-<h2>If & Else Condition<h2>
+<h2>If & Else Condition</h2>
 <pre>
 if condition
 //statements
@@ -40,7 +40,7 @@ else
 endif
 </pre>
 
-<h2>Multiple Conditions<h2>
+<h2>Multiple Conditions</h2>
 <pre>
 if condition
 //statements
