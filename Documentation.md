@@ -53,3 +53,29 @@ else
 endif
 </pre>
 
+<h1>Type Casting</h2>
+<pre>
+number = "5" as int
+value = 5 as string
+status  = "true" as boolean
+temperature = "95.4" as float
+</pre>
+<h1>Method</h1>
+<h2>With Paramters</h2>
+<pre>
+method identifier with a
+//statements
+return a
+endmethod
+
+call identifier with 1
+</pre>
+<h2>Without Paramters</h2>
+<pre>
+method identifier
+//statements
+return "Hello World"
+endmethod
+
+call identifier
+</pre>
