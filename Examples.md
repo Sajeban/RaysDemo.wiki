@@ -1,5 +1,20 @@
-<h1>Even number finding Program</h1>
+<h1>Grade Calculation</h1>
+</pre>
+speak "Enter marks"
+marks = input as int
+if marks>=75
+speak "A"
+elseif marks>=60
+speak "B"
+elseif marks>=50
+speak "C"
+elseif marks>=35
+speak "S"
+else
+speak "W"
+endif
 
+<pre>
 
 <h1>Finding Leap Year</h1>
 <pre>
