@@ -1,5 +1,5 @@
 <h1>Grade Calculation</h1>
-</pre>
+<pre>
 speak "Enter marks"
 marks = input as int
 if marks>=75
@@ -14,7 +14,7 @@ else
 speak "W"
 endif
 
-<pre>
+</pre>
 
 <h1>Finding Leap Year</h1>
 <pre>
