@@ -53,7 +53,7 @@ else
 endif
 </pre>
 
-<h1>Type Casting</h2>
+<h1>Type Casting</h1>
 <pre>
 number = "5" as int
 value = 5 as string
