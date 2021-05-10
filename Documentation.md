@@ -96,3 +96,22 @@ name = input
 <pre>
 name = call input
 </pre>
+
+<h1>Case Insensitivity</h1>
+<pre>
+    //keywords and identifiers are case insensitive
+    number1 = 10
+    printline Number1
+    prIntLINE NuMber1
+
+    //case sensitive for string literals
+    //"hi" is not equal to "Hi"
+
+    if "hi" equals "HI"
+    speak "Same string"
+    else
+    speak "different string"
+    endif
+
+</pre>
+
