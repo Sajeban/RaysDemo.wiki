@@ -23,3 +23,33 @@ printline "Rays in every line"
 x=x-1
 endwhile
 </pre>
+
+<h1>Conditional Statements<h1>
+<h2>If Condition<h2>
+<pre>
+if condition
+//statements
+endif
+</pre>
+<h2>If & Else Condition<h2>
+<pre>
+if condition
+//statements
+else
+//statements
+endif
+</pre>
+
+<h2>Multiple Conditions<h2>
+<pre>
+if condition
+//statements
+elseif
+//statements
+//elseif
+//statements
+else
+//statements
+endif
+</pre>
+
