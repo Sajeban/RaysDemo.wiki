@@ -99,19 +99,19 @@ name = call input
 
 <h1>Case Insensitivity</h1>
 <pre>
-    //keywords and identifiers are case insensitive
-    number1 = 10
-    printline Number1
-    prIntLINE NuMber1
+//keywords and identifiers are case insensitive
+number1 = 10
+printline Number1
+prIntLINE NuMber1
 
-    //case sensitive for string literals
-    //"hi" is not equal to "Hi"
+//case sensitive for string literals
+//"hi" is not equal to "Hi"
 
-    if "hi" equals "HI"
-    speak "Same string"
-    else
-    speak "different string"
-    endif
+if "hi" equals "HI"
+speak "Same string"
+else
+speak "different string"
+endif
 
 </pre>
 
