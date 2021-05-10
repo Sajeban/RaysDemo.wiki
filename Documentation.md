@@ -8,4 +8,8 @@ Speak-> Generates audio as an output<br>
 > speak "Hello World"<br>
 
 <h1>Repetition Statements</h1>
-<p></p>
+<pre>
+repeat 5 times
+print "Hello World"
+endrepeat
+</pre>
