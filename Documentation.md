@@ -14,3 +14,12 @@ repeat 5 times
 print "Hello World"
 endrepeat
 </pre>
+
+<h2>While Statement</h2>
+<pre>
+x=3
+while x > 0
+printline "Rays in every line"
+x=x-1
+endwhile
+</pre>
